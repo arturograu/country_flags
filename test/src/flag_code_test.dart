@@ -18,6 +18,31 @@ void main() {
     test('returns null for an invalid country code', () {
       expect(FlagCode.fromCountryCode('ZZ'), isNull);
     });
+
+    test('maps exceptionally reserved codes that have a flag', () {
+      expect(FlagCode.fromCountryCode('AC'), 'sh-ac');
+      expect(FlagCode.fromCountryCode('CP'), 'cp');
+      expect(FlagCode.fromCountryCode('DG'), 'dg');
+      expect(FlagCode.fromCountryCode('EU'), 'eu');
+      expect(FlagCode.fromCountryCode('IC'), 'ic');
+      expect(FlagCode.fromCountryCode('TA'), 'sh-ta');
+      expect(FlagCode.fromCountryCode('UN'), 'un');
+    });
+
+    test('maps subdivision codes that have a flag', () {
+      expect(FlagCode.fromCountryCode('SH-AC'), 'sh-ac');
+      expect(FlagCode.fromCountryCode('SH-HL'), 'sh-hl');
+      expect(FlagCode.fromCountryCode('SH-TA'), 'sh-ta');
+      expect(FlagCode.fromCountryCode('BQ-BO'), 'bq-bo');
+      expect(FlagCode.fromCountryCode('BQ-SE'), 'bq-se');
+      expect(FlagCode.fromCountryCode('ES-CN'), 'ic');
+      expect(FlagCode.fromCountryCode('ES-CT'), 'es-ct');
+      expect(FlagCode.fromCountryCode('es-ga'), 'es-ga');
+      expect(FlagCode.fromCountryCode('ES-PV'), 'es-pv');
+      expect(FlagCode.fromCountryCode('IQ-KR'), 'iq-kr');
+      expect(FlagCode.fromCountryCode('PT-20'), 'pt-20');
+      expect(FlagCode.fromCountryCode('PT-30'), 'pt-30');
+    });
   });
 
   group('FlagCode.fromLanguageCode', () {
