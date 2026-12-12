@@ -52,6 +52,16 @@ or
 ```dart
 CountryFlag.fromCountryCode('ESP');
 ```
+### Use a custom fallback
+
+You can provide a custom widget to display when the flag code cannot be resolved.
+
+```dart
+CountryFlag.fromCountryCode(
+  'XX',
+  fallback: const Icon(Icons.public),
+);
+```
 
 It also accepts the exceptionally reserved ISO 3166-1 codes that have their own flag (`AC`, `CP`, `DG`, `EU`, `IC`, `TA`, `UN`) and the ISO 3166-2 subdivisions that [flag-icons](https://github.com/lipis/flag-icons) provides (for example `GB-SCT`, `ES-CT` or `BQ-BO`):
 
