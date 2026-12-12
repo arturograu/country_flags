@@ -147,12 +147,12 @@ class _MyAppState extends State<MyApp> {
         countryCode: countryCode,
       );
 
-  Widget _buildCurrencyFlag(String countryCode) => _FlagItem(
-        flag: CountryFlag.fromCountryCode(
-          countryCode,
+  Widget _buildCurrencyFlag(String currencyCode) => _FlagItem(
+        flag: CountryFlag.fromCurrencyCode(
+          currencyCode,
           theme: _tab.getFlagTheme(Circle()),
         ),
-        countryCode: countryCode,
+        countryCode: currencyCode,
       );
 
   Widget _buildDdiFlag(String ddiCode) => _FlagItem(
