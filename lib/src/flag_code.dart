@@ -470,6 +470,7 @@ class FlagCode {
     'bs': 'ba',
     'ca': 'ca',
     'ceb': 'ph',
+    'cnr': 'me',
     'cs': 'cz',
     'cs-cz': 'cz',
     'cy': 'cy',
@@ -755,9 +756,7 @@ class FlagCode {
   /// Returns `null` if the currency code is not found.
   static String? fromCurrencyCode(String currencyCode) =>
       _flagCodesCurrencies.entries
-          .singleWhereOrNull(
-            (entry) => entry.key == currencyCode.toUpperCase(),
-          )
+          .singleWhereOrNull((entry) => entry.key == currencyCode.toUpperCase())
           ?.value;
 
   /// Get the primary flag code from a phone prefix code (e.g., +55 or 55).
