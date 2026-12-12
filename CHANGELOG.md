@@ -1,6 +1,9 @@
-## Unreleased
+## 4.2.0
 
-- fix: add missing mapping for Montenegrin language in `_flagCodesLanguages`
+- feat: add an optional `fallback` widget to all constructors, shown when the flag cannot be resolved
+- feat: `fromCountryCode` now resolves the reserved codes `AC`, `CP`, `DG`, `EU`, `IC`, `TA`, `UN` and the subdivisions `BQ-BO`, `BQ-SE`, `ES-CN`, `ES-CT`, `ES-GA`, `ES-PV`, `IQ-KR`, `PT-20`, `PT-30`, `SH-AC`, `SH-HL`, `SH-TA`
+- feat: update flags to flag-icons v7.7.0, with updated colours and shapes for most flags
+- fix: add missing mapping for the Montenegrin language code (`cnr`)
 
 ## 4.1.2
 
