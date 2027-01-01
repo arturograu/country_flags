@@ -1,3 +1,8 @@
+## 4.2.1
+
+- fix: US and UM flags missing their stars
+- docs: add a flag loading benchmark to the README
+
 ## 4.2.0
 
 - feat: add an optional `fallback` widget to all constructors, shown when the flag cannot be resolved
