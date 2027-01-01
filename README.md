@@ -8,6 +8,8 @@
 
 A Flutter package for displaying the SVG image or the emoji of a country's flag.
 
+The flags load about 6 times faster than parsing the SVGs at runtime, with no extra setup. See [Fast by default](#fast-by-default).
+
 The flag can be generated using:
 
 - Country codes
@@ -27,6 +29,14 @@ For a list of supported languages, visit www.lingoes.net/en/translator/langcode.
 ### Emoji flags
 
 ![Emoji flags](emoji_flags.png)
+
+## Fast by default
+
+Every flag ships precompiled to a binary format, so your app never parses an SVG at runtime. There is nothing to configure: add the package and the flags are already optimized.
+
+Loading a flag this way is about 6 times faster than parsing the same SVG with `flutter_svg`.
+
+![Time to load one flag](flag_loading_benchmark.png)
 
 ## Installation
 
@@ -129,12 +139,6 @@ CountryFlag.fromCountryCode(
   theme: EmojiTheme(size: 60),
 )
 ```
-
-## Performance
-
-The flags are shipped as precompiled [jovial_svg](https://github.com/zathras/jovial_svg) binaries (`.si`), so no SVG is parsed at runtime. Loading a flag this way is about 6 times faster than parsing the same SVG with `flutter_svg`.
-
-![Time to load one flag](flag_loading_benchmark.png)
 
 ## Credits
 
