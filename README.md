@@ -130,6 +130,12 @@ CountryFlag.fromCountryCode(
 )
 ```
 
+## Performance
+
+The flags are shipped as precompiled [jovial_svg](https://github.com/zathras/jovial_svg) binaries (`.si`), so no SVG is parsed at runtime. Loading a flag this way is about 6 times faster than parsing the same SVG with `flutter_svg`.
+
+![Time to load one flag](flag_loading_benchmark.png)
+
 ## Credits
 
 Special thanks to [jovial_svg](https://github.com/zathras/jovial_svg) which is utilized to render the SVG images from binary files.
